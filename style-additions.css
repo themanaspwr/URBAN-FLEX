@@ -210,6 +210,11 @@
     .map-container {
         height: 300px;
     }
+
+    /* Force color on mobile for better UX */
+    .trainer-img {
+        filter: grayscale(0%);
+    }
 }
 
 /* New Footer Layout */
